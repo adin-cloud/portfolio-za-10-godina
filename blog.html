@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog i tehnički osvrti | Adin Dautović (2036)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="vrh">
+  <a href="#glavni-sadrzaj" class="preskoci">Preskoči na sadržaj</a>
+
+  <header>
+    <div class="okvir okvir-zaglavlja">
+      <a href="index.html" class="brend"><span class="brend-znak">AD</span> Adin <span>Dautović</span></a>
+      <nav aria-label="Glavna navigacija">
+        <ul>
+          <li><a href="index.html" class="nav-link">Početna</a></li>
+          <li><a href="galerija.html" class="nav-link">Galerija</a></li>
+          <li><a href="blog.html" class="nav-link aktivan" aria-current="page">Blog</a></li>
+          <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="glavni-sadrzaj" class="okvir">
+    <section aria-labelledby="naslov-blog">
+      <h1 id="naslov-blog">Blog i osvrti na deset godina rada</h1>
+      <p>
+        Bilješke o inženjerskim odlukama, arhitekturi sistema i lekcijama koje sam naučio od studentskih dana na Odsjeku za kompjuterske nauke do vođenja produkcijskih platformi.
+      </p>
+
+      <div class="blog-lista">
+        <article class="blog-clanak">
+          <h2>Od fakultetskih algoritama do produkcijskih web sistema</h2>
+          <time class="blog-datum" datetime="2036-02-14">14. februar 2036.</time>
+          <p>
+            Kada sam prije deset godina započinjao studij na PMF-u u Sarajevu, mnogi predmeti poput struktura podataka, matematičke logike i projektovanja baza djelovali su apstraktno. Tek tokom prvih praksi i kasnijeg rada na platformi KargoOs postalo je očigledno koliko ta temeljna znanja odlučuju o stabilnosti stvarnog softvera.
+          </p>
+          <p>
+            Okviri i biblioteke se mijenjaju na svakih nekoliko godina, ali razumijevanje složenosti upita, normalizacije podataka i čistog HTML i CSS modela ostaje trajna prednost. Najveći skok u mom radu desio se onda kada sam prestao dodavati nepotrebne slojeve apstrakcije i počeo projektovati sisteme od jasnih podataka i semantičke strukture prema korisniku.
+          </p>
+          <p>
+            Mlađim kolegama koji danas uče web programiranje uvijek savjetujem isto: savladajte osnove bez prečica. Ako znate kako browser tumači DOM, kako radi mreža i kako dizajnirati pouzdanu šemu baze, svaki novi alat postaje samo pomoćno sredstvo, a ne prepreka.
+          </p>
+        </article>
+
+        <article class="blog-clanak">
+          <h2>Zašto smo u sistemu MedikaPortal odvojili revizijski trag</h2>
+          <time class="blog-datum" datetime="2035-11-08">8. novembar 2035.</time>
+          <p>
+            Prilikom projektovanja platforme MedikaPortal najveći izazov nije bio izgled interfejsa, nego povjerenje u integritet medicinskih nalaza. U zdravstvenim sistemima nije dovoljno samo šifrirati podatke na disku; potrebno je u svakom trenutku znati ko je, kada i iz koje uloge pristupio određenom dokumentu.
+          </p>
+          <p>
+            Odlučili smo odvojiti servis za zapisivanje revizijskog traga od primarne operativne baze u model koji dozvoljava isključivo dodavanje novih zapisa. Time smo spriječili bilo kakvu naknadnu izmjenu historije pristupa, čak i u slučaju kompromitovanja administratorskog naloga na aplikacijskom sloju.
+          </p>
+          <p>
+            Takva arhitektura zahtijevala je dodatno vrijeme u prvoj fazi razvoja, ali nam je omogućila da prođemo sve sigurnosne provjere bez ijedne primjedbe i da klijentima ponudimo sistem na koji se ljekari i pacijenti mogu osloniti godinama.
+          </p>
+        </article>
+
+        <article class="blog-clanak">
+          <h2>Šest godina rada na B2B platformama: lekcije o pouzdanosti</h2>
+          <time class="blog-datum" datetime="2035-06-21">21. juni 2035.</time>
+          <p>
+            Razvoj platformi KargoOs i EkoMreža naučio me da poslovni korisnici ne traže vizuelne efekte, nego predvidljivost i brzinu. Kada dispečer u špediciji prati četrdeset vozila istovremeno ili kada inženjer u fabrici reaguje na vršno opterećenje mreže, svaka sekunda kašnjenja i svaki nejasan element interfejsa predstavljaju stvarni trošak.
+          </p>
+          <p>
+            Zato u svojim projektima insistiram na visokom kontrastu, jasnoj tipografskoj hijerarhiji, tabelama koje se lako skeniraju i formama sa trenutnom provjerom unosa. Tamna podloga sa kontrolisanim zelenim indikatorima pokazala se najugodnijom za cjelodnevni rad u dispečerskim i nadzornim centrima.
+          </p>
+          <p>
+            Nakon šest godina aktivne prakse i inženjeringa nakon diplome, najveća potvrda dobrog dizajna je sistem koji radi tiho u pozadini i omogućava korisnicima da svoj posao završe bez nepotrebnih koraka.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="okvir okvir-podnozja">
+      <div class="podnozje-info">
+        <p>&copy; 2036 Adin Dautović. Sva prava zadržana.</p>
+        <p>Izvor slika: vlastita fotografija autora i autorski vektorski SVG mockupi u folderu slike/.</p>
+      </div>
+      <ul class="podnozje-linkovi">
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="galerija.html">Galerija</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="#vrh" class="nazad-na-vrh">Nazad na vrh</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

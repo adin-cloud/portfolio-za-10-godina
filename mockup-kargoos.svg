@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Mockup početne stranice platforme KargoOs">
+  <defs>
+    <linearGradient id="kBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1410"/>
+      <stop offset="100%" stop-color="#050706"/>
+    </linearGradient>
+    <linearGradient id="kArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#050706"/>
+  <rect x="20" y="20" width="760" height="460" rx="16" fill="url(#kBg)" stroke="#23382b" stroke-width="2"/>
+  <rect x="20" y="20" width="760" height="52" rx="16" fill="#101a14"/>
+  <circle cx="50" cy="46" r="6" fill="#22c55e"/>
+  <circle cx="70" cy="46" r="6" fill="#2c4034"/>
+  <circle cx="90" cy="46" r="6" fill="#2c4034"/>
+  <text x="128" y="51" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">Kargo<tspan fill="#22c55e">Os</tspan></text>
+  <text x="230" y="51" fill="#9ca8a1" font-family="sans-serif" font-size="12">Rute</text>
+  <text x="285" y="51" fill="#9ca8a1" font-family="sans-serif" font-size="12">Flota</text>
+  <text x="340" y="51" fill="#9ca8a1" font-family="sans-serif" font-size="12">Carina</text>
+  <rect x="646" y="34" width="112" height="24" rx="6" fill="#22c55e"/>
+  <text x="702" y="50" text-anchor="middle" fill="#050706" font-family="sans-serif" font-size="11" font-weight="700">Nova pošiljka</text>
+  <text x="48" y="114" fill="#4ade80" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1.5">DISPEČERSKI KONTROLNI CENTAR</text>
+  <text x="48" y="148" fill="#ffffff" font-family="sans-serif" font-size="26" font-weight="700">Nadzor koridora i voznog parka uživo</text>
+  <rect x="48" y="174" width="218" height="114" rx="12" fill="#0f1813" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="68" y="204" fill="#9ca8a1" font-family="sans-serif" font-size="11" font-weight="600">AKTIVNE POŠILJKE</text>
+  <text x="68" y="246" fill="#ffffff" font-family="sans-serif" font-size="32" font-weight="800">1.482</text>
+  <text x="68" y="270" fill="#4ade80" font-family="sans-serif" font-size="12">+14.2% mjesečni protok</text>
+  <rect x="284" y="174" width="218" height="114" rx="12" fill="#0f1813" stroke="#23382b" stroke-width="1.5"/>
+  <text x="304" y="204" fill="#9ca8a1" font-family="sans-serif" font-size="11" font-weight="600">TAČNOST ISPORUKA</text>
+  <text x="304" y="246" fill="#ffffff" font-family="sans-serif" font-size="32" font-weight="800">99.4%</text>
+  <text x="304" y="270" fill="#4ade80" font-family="sans-serif" font-size="12">34 regionalna čvorišta</text>
+  <rect x="520" y="174" width="232" height="114" rx="12" fill="#0f1813" stroke="#23382b" stroke-width="1.5"/>
+  <text x="540" y="204" fill="#9ca8a1" font-family="sans-serif" font-size="11" font-weight="600">ISPUŠTENI KILOMETRI</text>
+  <polygon points="540,268 576,248 612,256 648,224 684,234 732,208 732,272 540,272" fill="url(#kArea)"/>
+  <polyline points="540,268 576,248 612,256 648,224 684,234 732,208" fill="none" stroke="#22c55e" stroke-width="3"/>
+  <rect x="48" y="308" width="704" height="146" rx="12" fill="#0a100c" stroke="#23382b" stroke-width="1.5"/>
+  <rect x="48" y="308" width="704" height="36" rx="12" fill="#111b15"/>
+  <text x="68" y="331" fill="#4ade80" font-family="monospace" font-size="11" font-weight="700">ŠIFRA</text>
+  <text x="190" y="331" fill="#4ade80" font-family="monospace" font-size="11" font-weight="700">RELACIJA KORIDORA</text>
+  <text x="480" y="331" fill="#4ade80" font-family="monospace" font-size="11" font-weight="700">STATUS</text>
+  <text x="660" y="331" fill="#4ade80" font-family="monospace" font-size="11" font-weight="700">ETA</text>
+  <text x="68" y="374" fill="#ffffff" font-family="monospace" font-size="13">KRG-408</text>
+  <text x="190" y="374" fill="#ffffff" font-family="sans-serif" font-size="13">Sarajevo — Zagreb — Beč</text>
+  <rect x="478" y="358" width="96" height="22" rx="4" fill="#14331f"/>
+  <text x="526" y="373" text-anchor="middle" fill="#4ade80" font-family="sans-serif" font-size="11" font-weight="700">Na ruti</text>
+  <text x="660" y="374" fill="#ffffff" font-family="monospace" font-size="13">16:40</text>
+  <line x1="68" y1="396" x2="732" y2="396" stroke="#1a2920" stroke-width="1"/>
+  <text x="68" y="426" fill="#ffffff" font-family="monospace" font-size="13">KRG-412</text>
+  <text x="190" y="426" fill="#ffffff" font-family="sans-serif" font-size="13">Tuzla — Maribor — Minhen</text>
+  <rect x="478" y="410" width="96" height="22" rx="4" fill="#14331f"/>
+  <text x="526" y="425" text-anchor="middle" fill="#4ade80" font-family="sans-serif" font-size="11" font-weight="700">Carinjenje OK</text>
+  <text x="660" y="426" fill="#ffffff" font-family="monospace" font-size="13">18:15</text>
+</svg>

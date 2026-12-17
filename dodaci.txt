@@ -1,0 +1,5 @@
+Link "Preskoči na sadržaj" (.preskoci) na vrhu svake stranice koji postaje vidljiv pri Tab fokusu radi pristupačnosti tastaturom.
+Namjenski stil za štampu (@media print) koji sakriva navigaciju, kontakt formu, mapu i pomoćne linkove te prilagođava boje za čist ispis na papiru.
+FAQ sekcija na početnoj stranici realizovana pomoću čistih HTML elemenata <details> i <summary> bez upotrebe JavaScripta.
+Link "Nazad na vrh" (#vrh) u podnožju svake stranice za brz povratak na početak dokumenta.
+Kontekstualni bedževi na karticama projekata i galerije (.kartica sa position: relative i .bedz sa position: absolute; top: 0.75rem; right: 0.75rem;).

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt i konsultacije | Adin Dautović (2036)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="vrh">
+  <a href="#glavni-sadrzaj" class="preskoci">Preskoči na sadržaj</a>
+
+  <header>
+    <div class="okvir okvir-zaglavlja">
+      <a href="index.html" class="brend"><span class="brend-znak">AD</span> Adin <span>Dautović</span></a>
+      <nav aria-label="Glavna navigacija">
+        <ul>
+          <li><a href="index.html" class="nav-link">Početna</a></li>
+          <li><a href="galerija.html" class="nav-link">Galerija</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="kontakt.html" class="nav-link aktivan" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="glavni-sadrzaj" class="okvir">
+    <section aria-labelledby="naslov-kontakt">
+      <h1 id="naslov-kontakt">Kontakt i tehničke konsultacije</h1>
+      <p>
+        Za upite o projektovanju novih web sistema, reviziji arhitekture ili dugoročnoj saradnji koristite formu ispod ili navedene poslovne podatke.
+      </p>
+
+      <div class="kontakt-mreza">
+        <div class="kontakt-kartica-info">
+          <h2>Poslovni podaci i lokacija</h2>
+          <div class="kontakt-stavka">
+            <strong>Ime i prezime:</strong> Adin Dautović, BSc kompjuterskih nauka
+          </div>
+          <div class="kontakt-stavka">
+            <strong>Službeni e-mail:</strong> <a href="mailto:kontakt@dautovic-systems.ba">kontakt@dautovic-systems.ba</a>
+          </div>
+          <div class="kontakt-stavka">
+            <strong>Područje rada:</strong> Sarajevo · Daljinska saradnja za EU i region
+          </div>
+          <div class="kontakt-stavka">
+            <strong>Dostupnost:</strong> Ponedjeljak – Petak, 09:00 – 17:00
+          </div>
+
+          <div class="mapa-okvir">
+            <iframe
+              title="Ugrađena mapa lokacije radnog studija u Sarajevu"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=18.3800%2C43.8450%2C18.4350%2C43.8680&amp;layer=mapnik"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <div>
+          <h2>Pošaljite projektni upit</h2>
+          <form class="kontakt-forma" action="#" method="post">
+            <fieldset>
+              <legend>Podaci o pošiljaocu</legend>
+
+              <div class="forma-grupa">
+                <label for="ime">Ime i prezime *</label>
+                <input type="text" id="ime" name="ime" required placeholder="Npr. Selma Kovačević">
+              </div>
+
+              <div class="forma-grupa">
+                <label for="email">E-mail adresa *</label>
+                <input type="email" id="email" name="email" required placeholder="ime@organizacija.ba">
+              </div>
+
+              <div class="forma-grupa">
+                <label for="organizacija">Kompanija ili ustanova</label>
+                <input type="text" id="organizacija" name="organizacija" placeholder="Naziv organizacije (opcionalno)">
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Parametri saradnje</legend>
+
+              <div class="forma-grupa">
+                <label for="vrsta-saradnje">Oblast upita</label>
+                <select id="vrsta-saradnje" name="vrsta_saradnje">
+                  <option value="arhitektura">Projektovanje nove web platforme</option>
+                  <option value="revizija">Revizija postojećeg sistema i baze</option>
+                  <option value="konsultacije">Tehničko savjetovanje i mentorstvo</option>
+                </select>
+              </div>
+
+              <div class="forma-grupa">
+                <label for="faze">Planirani broj faza projekta (1–4) *</label>
+                <input type="number" id="faze" name="faze" min="1" max="4" value="1" required>
+                <span class="pomocni-tekst">Unesite vrijednost od 1 do 4 kvartalne faze isporuke.</span>
+              </div>
+
+              <div class="forma-grupa">
+                <label for="poruka">Tehnički opis zahtjeva *</label>
+                <textarea id="poruka" name="poruka" required placeholder="Opišite cilj sistema, ključne korisnike i željeni okvir realizacije..."></textarea>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="dugme">Pošalji upit</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="okvir okvir-podnozja">
+      <div class="podnozje-info">
+        <p>&copy; 2036 Adin Dautović. Sva prava zadržana.</p>
+        <p>Izvor slika: vlastita fotografija autora i autorski vektorski SVG mockupi u folderu slike/.</p>
+      </div>
+      <ul class="podnozje-linkovi">
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="galerija.html">Galerija</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="#vrh" class="nazad-na-vrh">Nazad na vrh</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

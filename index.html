@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adin Dautović | Softverski inženjer i sistemski arhitekt (2036)</title>
+  <meta name="description" content="Lični portfolio (HTML + CSS) iz perspektive 10 godina razvoja, sa tri konceptna sistema, galerijom, blogom i validiranom kontakt formom.">
+  <meta property="og:title" content="Adin Dautović | Softverski inženjer i sistemski arhitekt (2036)">
+  <meta property="og:description" content="Lični portfolio (HTML + CSS) iz perspektive 10 godina razvoja, sa tri konceptna sistema, galerijom, blogom i validiranom kontakt formom.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="vrh">
+  <a href="#glavni-sadrzaj" class="preskoci">Preskoči na sadržaj</a>
+
+  <header>
+    <div class="okvir okvir-zaglavlja">
+      <a href="index.html" class="brend"><span class="brend-znak">AD</span> Adin <span>Dautović</span></a>
+      <nav aria-label="Glavna navigacija">
+        <ul>
+          <li><a href="index.html" class="nav-link aktivan" aria-current="page">Početna</a></li>
+          <li><a href="galerija.html" class="nav-link">Galerija</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="glavni-sadrzaj" class="okvir">
+    <section aria-labelledby="naslov-predstavljanje">
+      <div class="uvod">
+        <div>
+          <p class="uvod-nadnaslov">Portfolio perspektiva · 10 godina razvoja (2026–2036)</p>
+          <h1 id="naslov-predstavljanje">Adin Dautović — arhitekt pouzdanih web sistema</h1>
+          <p>
+            Zovem se <strong>Adin Dautović</strong> i ovaj portfolio predstavlja moju profesionalnu poziciju deset godina od početka studija na Odsjeku za matematičke i kompjuterske nauke Prirodno-matematičkog fakulteta Univerziteta u Sarajevu. Nakon što sam bachelor studij završio u roku od četiri godine uz fokus na algoritme, baze podataka i web programiranje, narednih šest godina posvetio sam praktičnom inženjeringu, stručnim praksama i izgradnji kompleksnih poslovnih aplikacija.
+          </p>
+          <p>
+            Danas radim kao <strong>senior full-stack inženjer i softverski arhitekt</strong> specijalizovan za web platforme koje obrađuju podatke u realnom vremenu. Moj rad spaja čistu semantičku strukturu korisničkog interfejsa, strogu sigurnost podataka i stabilnu serversku infrastrukturu koja bez zastoja opslužuje logističke, zdravstvene i energetske sisteme u regionu.
+          </p>
+          <p>
+            Trenutno tražim dugoročne tehničke izazove na poziciji vodećeg sistemskog arhitekte ili tehničkog konsultanta za kompanije kojima je potrebna modernizacija zastarjelih procesa i izgradnja održivih web platformi od nule. Otvoren sam za strateška partnerstva, reviziju postojeće arhitekture i mentorstvo mlađih inženjerskih timova.
+          </p>
+          <div class="uvod-akcije">
+            <a href="galerija.html" class="dugme">Pregledaj galeriju radova</a>
+            <a href="kontakt.html" class="dugme dugme-sekundarno">Zakaži konsultaciju</a>
+          </div>
+        </div>
+        <div class="uvod-slika">
+          <div class="profil-krug">
+            <img src="slike/adin-profil.jpeg" alt="Portret Adina Dautovića, softverskog inženjera i autora portfolija">
+          </div>
+          <p class="profil-potpis">Adin Dautović · BSc PMF UNSA</p>
+          <p class="profil-podnaslov">Senior Systems Architect · 2026–2036</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="naslov-projekti">
+      <h2 id="naslov-projekti">Tri ključna konceptna sistema</h2>
+      <p>
+        U proteklih šest godina produkcijskog rada dizajnirao sam i vodio implementaciju tri velika web sistema. Svaki projekat prati jasan prikaz početne stranice (homepage mockup) i skup mjernih funkcionalnosti razvijenih za stvarne operativne potrebe.
+      </p>
+
+      <div class="mreza-projekata">
+        <article class="kartica">
+          <span class="bedz">Logistika · 2035</span>
+          <figure>
+            <img src="slike/mockup-kargoos.svg" alt="Homepage mockup platforme KargoOs sa tamnim kontrolnim panelom, karticama aktivnih pošiljki i tabelom ruta">
+            <figcaption>Mjesto za homepage mockup: KargoOs kontrolni centar sa pregledom ruta i statusa flote.</figcaption>
+          </figure>
+          <h3>KargoOs — Logistička i dispečerska platforma</h3>
+          <p>
+            Centralizovana B2B web aplikacija namijenjena regionalnim špediterskim kompanijama za planiranje međunarodnih transportnih koridora, nadzor voznog parka i digitalnu razmjenu teretnih listova.
+          </p>
+          <ul class="lista-funkcionalnosti">
+            <li>Interaktivna dispečerska tabla sa statusom pošiljki i vremenom dolaska</li>
+            <li>Automatsko generisanje carinske dokumentacije i PDF otpremnica</li>
+            <li>Proračun optimalnih ruta i analiza potrošnje goriva po vozilu</li>
+            <li>Uloge pristupa odvojene za dispečere, vozače i finansije</li>
+          </ul>
+          <a href="galerija.html" class="dugme dugme-sekundarno">Vidi detalje u galeriji</a>
+        </article>
+
+        <article class="kartica">
+          <span class="bedz">Zdravstvo · 2034</span>
+          <figure>
+            <img src="slike/mockup-medikaportal.svg" alt="Homepage mockup sistema MedikaPortal sa bočnim menijem ordinacija, statusom šifriranja nalaza i listom termina">
+            <figcaption>Mjesto za homepage mockup: MedikaPortal radna površina za ljekare i verifikaciju nalaza.</figcaption>
+          </figure>
+          <h3>MedikaPortal — Sistem za dijagnostiku i termine</h3>
+          <p>
+            Sigurna web platforma za privatne poliklinike i laboratorije koja omogućava brzu isporuku laboratorijskih nalaza pacijentima i koordinaciju termina između više specijalizovanih ordinacija.
+          </p>
+          <ul class="lista-funkcionalnosti">
+            <li>Šifrirana arhiva nalaza sa digitalnim potpisom ljekara</li>
+            <li>Kalendar zakazivanja po ordinacijama bez preklapanja termina</li>
+            <li>Nepromjenjivi revizijski zapis svakog pregleda dokumenta</li>
+            <li>Prilagođeni prikaz nalaza za čistu i preglednu štampu</li>
+          </ul>
+          <a href="galerija.html" class="dugme dugme-sekundarno">Vidi detalje u galeriji</a>
+        </article>
+
+        <article class="kartica">
+          <span class="bedz">Energetika · 2036</span>
+          <figure>
+            <img src="slike/mockup-ekomreza.svg" alt="Homepage mockup platforme EkoMreža sa stupčastim grafikonom satne potrošnje energije i indikatorom godišnje uštede">
+            <figcaption>Mjesto za homepage mockup: EkoMreža analitički ekran za nadzor pametnih brojila.</figcaption>
+          </figure>
+          <h3>EkoMreža — Analitika potrošnje energije</h3>
+          <p>
+            Web sistem za industrijske pogone i javne ustanove koji prikuplja očitanja sa pametnih brojila, identifikuje vršna opterećenja i pomaže u smanjenju operativnih troškova električne energije.
+          </p>
+          <ul class="lista-funkcionalnosti">
+            <li>Praćenje satne i mjesečne potrošnje po mjernim stanicama</li>
+            <li>Automatska upozorenja pri približavanju vršnom opterećenju</li>
+            <li>Uporedni izvještaji troškova po objektima i kvartalima</li>
+            <li>Standardizovani izvoz podataka u otvorene formate</li>
+          </ul>
+          <a href="galerija.html" class="dugme dugme-sekundarno">Vidi detalje u galeriji</a>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="naslov-vjestine">
+      <h2 id="naslov-vjestine">Tehničke vještine i inženjerski alati</h2>
+      <p>
+        Pregled ključnih tehnologija i nivoa vladanja stečenih kroz fakultetsku osnovu i šest godina intenzivnog rada na produkcijskim sistemima.
+      </p>
+
+      <div class="vjestine-mreza">
+        <div class="vjestina-kategorija">
+          <h3>Frontend &amp; Arhitektura</h3>
+          <div class="vjestina-stavka">
+            <div class="vjestina-zaglavlje">
+              <span>Semantički HTML5 &amp; Pristupačnost</span>
+              <span class="vjestina-procenat">95%</span>
+            </div>
+            <div class="progres-traka"><div class="progres-ispuna nivo-95"></div></div>
+          </div>
+          <div class="vjestina-stavka">
+            <div class="vjestina-zaglavlje">
+              <span>Moderni CSS3, Grid &amp; Flexbox</span>
+              <span class="vjestina-procenat">95%</span>
+            </div>
+            <div class="progres-traka"><div class="progres-ispuna nivo-95"></div></div>
+          </div>
+          <div class="vjestina-stavka">
+            <div class="vjestina-zaglavlje">
+              <span>TypeScript &amp; React SPA</span>
+              <span class="vjestina-procenat">90%</span>
+            </div>
+            <div class="progres-traka"><div class="progres-ispuna nivo-90"></div></div>
+          </div>
+        </div>
+
+        <div class="vjestina-kategorija">
+          <h3>Backend &amp; Baze podataka</h3>
+          <div class="vjestina-stavka">
+            <div class="vjestina-zaglavlje">
+              <span>PostgreSQL &amp; Optimizacija upita</span>
+              <span class="vjestina-procenat">90%</span>
+            </div>
+            <div class="progres-traka"><div class="progres-ispuna nivo-90"></div></div>
+          </div>
+          <div class="vjestina-stavka">
+            <div class="vjestina-zaglavlje">
+              <span>Node.js &amp; Distribuirani servisi</span>
+              <span class="vjestina-procenat">85%</span>
+            </div>
+            <div class="progres-traka"><div class="progres-ispuna nivo-85"></div></div>
+          </div>
+          <div class="vjestina-stavka">
+            <div class="vjestina-zaglavlje">
+              <span>REST API &amp; WebSocket telemetrija</span>
+              <span class="vjestina-procenat">85%</span>
+            </div>
+            <div class="progres-traka"><div class="progres-ispuna nivo-85"></div></div>
+          </div>
+        </div>
+
+        <div class="vjestina-kategorija">
+          <h3>Sigurnost &amp; Infrastruktura</h3>
+          <div class="vjestina-stavka">
+            <div class="vjestina-zaglavlje">
+              <span>Kontrola pristupa (RBAC) &amp; TLS</span>
+              <span class="vjestina-procenat">90%</span>
+            </div>
+            <div class="progres-traka"><div class="progres-ispuna nivo-90"></div></div>
+          </div>
+          <div class="vjestina-stavka">
+            <div class="vjestina-zaglavlje">
+              <span>Linux, Docker &amp; CI/CD</span>
+              <span class="vjestina-procenat">85%</span>
+            </div>
+            <div class="progres-traka"><div class="progres-ispuna nivo-85"></div></div>
+          </div>
+          <div class="vjestina-stavka">
+            <div class="vjestina-zaglavlje">
+              <span>Revizija sistema i performansi</span>
+              <span class="vjestina-procenat">80%</span>
+            </div>
+            <div class="progres-traka"><div class="progres-ispuna nivo-80"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="naslov-tabela">
+      <h2 id="naslov-tabela">Desetogodišnji pregled ekspertize i karijere</h2>
+      <p>
+        Sljedeća tabela sažima moj razvojni put od osnovnih studija na PMF-u u Sarajevu do samostalnog vođenja produkcijskih softverskih projekata.
+      </p>
+      <div class="tabela-okvir">
+        <table>
+          <caption>Faze profesionalnog razvoja i ključne tehnologije (2026–2036)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Period</th>
+              <th scope="col">Uloga / Fokus</th>
+              <th scope="col">Ključne tehnologije</th>
+              <th scope="col">Glavni rezultat</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">2026–2030</th>
+              <td>Bachelor studij (PMF UNSA)</td>
+              <td>HTML5, CSS3, C++, SQL, Algoritmi</td>
+              <td>Završen studij i prvi akademski web projekti</td>
+            </tr>
+            <tr>
+              <th scope="row">2030–2031</th>
+              <td>Stručna praksa i Junior Developer</td>
+              <td>TypeScript, PostgreSQL, REST API, Git</td>
+              <td>Prvi produkcijski moduli za evidenciju klijenata</td>
+            </tr>
+            <tr>
+              <th scope="row">2031–2033</th>
+              <td>Full-Stack Web Developer</td>
+              <td>Node.js, React, Docker, Relacione baze</td>
+              <td>Isporuka internih poslovnih alata za tri klijenta</td>
+            </tr>
+            <tr>
+              <th scope="row">2033–2034</th>
+              <td>Specijalist za sigurnost i baze</td>
+              <td>TLS, AES-256, Kontrola pristupa, Linux</td>
+              <td>Arhitektura i pokretanje sistema MedikaPortal</td>
+            </tr>
+            <tr>
+              <th scope="row">2034–2035</th>
+              <td>Senior Systems Engineer</td>
+              <td>Distribuirani servisi, Redis, CI/CD</td>
+              <td>Razvoj dispečerske platforme KargoOs u realnom vremenu</td>
+            </tr>
+            <tr>
+              <th scope="row">2035–2036</th>
+              <td>Vodeći softverski arhitekt</td>
+              <td>Telemetrija, Analitika podataka, Cloud arhitektura</td>
+              <td>Pokretanje platforme EkoMreža i tehničko savjetovanje</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="naslov-faq">
+      <h2 id="naslov-faq">Česta pitanja o saradnji i arhitekturi</h2>
+      <p>
+        Odgovori na najčešća pitanja klijenata i partnerskih timova o načinu rada, dokumentaciji i održavanju sistema.
+      </p>
+      <div class="faq-lista">
+        <details>
+          <summary>Kako izgleda proces od prve konsultacije do produkcijskog puštanja sistema?</summary>
+          <p>
+            Svaki projekat započinje analizom poslovnih zahtjeva i definisanjem modela podataka u prvoj sedmici. Nakon toga izrađujem prototip interfejsa i arhitektonski plan, a implementacija se odvija u jasnim dvosedmičnim fazama sa redovnim pregledom napretka.
+          </p>
+        </details>
+        <details>
+          <summary>Da li preuzimate održavanje i reviziju postojećih web aplikacija?</summary>
+          <p>
+            Da. Radim detaljnu tehničku reviziju postojećeg koda, optimizaciju sporih upita nad bazom podataka i postepenu migraciju na moderniju i sigurniju arhitekturu bez prekida rada za krajnje korisnike.
+          </p>
+        </details>
+        <details>
+          <summary>Koliko su prikazani sistemi prilagođeni mobilnim uređajima i pristupačnosti?</summary>
+          <p>
+            Svi interfejsi se projektuju prema WCAG standardima kontrasta, uz potpunu podršku za navigaciju tastaturom, čitače ekrana i responzivan raspored od najmanjih mobilnih ekrana do širokih desktop monitora.
+          </p>
+        </details>
+        <details>
+          <summary>Šta je uključeno u tehničku dokumentaciju nakon završetka projekta?</summary>
+          <p>
+            Klijent dobija kompletnu šemu baze podataka, opis API ruta, upute za postavljanje i sigurnosne kopije, kao i edukaciju internog tima kako bi sistem mogao samostalno održavati i širiti.
+          </p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="okvir okvir-podnozja">
+      <div class="podnozje-info">
+        <p>&copy; 2036 Adin Dautović. Sva prava zadržana.</p>
+        <p>Izvor slika: vlastita fotografija autora i autorski vektorski SVG mockupi u folderu slike/.</p>
+      </div>
+      <ul class="podnozje-linkovi">
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="galerija.html">Galerija</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="#vrh" class="nazad-na-vrh">Nazad na vrh</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

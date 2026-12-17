@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerija radova | Adin Dautović (2036)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="vrh">
+  <a href="#glavni-sadrzaj" class="preskoci">Preskoči na sadržaj</a>
+
+  <header>
+    <div class="okvir okvir-zaglavlja">
+      <a href="index.html" class="brend"><span class="brend-znak">AD</span> Adin <span>Dautović</span></a>
+      <nav aria-label="Glavna navigacija">
+        <ul>
+          <li><a href="index.html" class="nav-link">Početna</a></li>
+          <li><a href="galerija.html" class="nav-link aktivan" aria-current="page">Galerija</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="glavni-sadrzaj" class="okvir">
+    <section aria-labelledby="naslov-galerija">
+      <h1 id="naslov-galerija">Galerija radova i sistemskih mockupa</h1>
+      <p>
+        Izbor od šest reprezentativnih vizuelnih prikaza iz desetogodišnjeg rada: tri početne stranice (homepage mockupa) glavnih web platformi te tri prateća modula za terenski rad, sigurnosnu arhitekturu i energetsku analitiku.
+      </p>
+
+      <h2>Šest odabranih radova u produkciji</h2>
+      <div class="mreza-projekata">
+        <article class="kartica">
+          <span class="bedz">Web platforma</span>
+          <figure>
+            <img src="slike/mockup-kargoos.svg" alt="Početni ekran platforme KargoOs sa tamnom pozadinom, zelenim metrikama ruta i tabelom aktivnih pošiljki">
+            <figcaption>Homepage mockup sistema KargoOs</figcaption>
+          </figure>
+          <h3>KargoOs — Dispečerski portal</h3>
+          <p>
+            Glavni kontrolni ekran za praćenje aktivnih kamionskih linija, tačnosti isporuka i statusa carinske dokumentacije u realnom vremenu.
+          </p>
+        </article>
+
+        <article class="kartica">
+          <span class="bedz">Zdravstveni sistem</span>
+          <figure>
+            <img src="slike/mockup-medikaportal.svg" alt="Početni ekran sistema MedikaPortal sa navigacijom ordinacija, karticom šifrirane laboratorije i rasporedom termina">
+            <figcaption>Homepage mockup sistema MedikaPortal</figcaption>
+          </figure>
+          <h3>MedikaPortal — Kliničko sučelje</h3>
+          <p>
+            Pregledni radni prostor za medicinsko osoblje koji objedinjuje verifikovane nalaze, status šifriranja i dnevni raspored ordinacija.
+          </p>
+        </article>
+
+        <article class="kartica">
+          <span class="bedz">Telemetrija</span>
+          <figure>
+            <img src="slike/mockup-ekomreza.svg" alt="Početni ekran platforme EkoMreža sa stupčastim grafikonom opterećenja mreže i prikazom godišnje uštede">
+            <figcaption>Homepage mockup platforme EkoMreža</figcaption>
+          </figure>
+          <h3>EkoMreža — Energetski nadzor</h3>
+          <p>
+            Analitička početna stranica za industrijske objekte sa prikazom satnog opterećenja, aktivnih senzora i upozorenja na vršnu potrošnju.
+          </p>
+        </article>
+
+        <article class="kartica">
+          <span class="bedz">Mobilni klijent</span>
+          <figure>
+            <img src="slike/galerija-mobilni-terminal.svg" alt="Prikaz mobilnog ekrana za vozače u sistemu KargoOs sa sljedećom tačkom rute i dugmetom za potvrdu predaje">
+            <figcaption>Terenski modul sistema KargoOs</figcaption>
+          </figure>
+          <h3>KargoOs — Terminal za vozače</h3>
+          <p>
+            Prilagođeni mobilni interfejs za vozače na terenu sa podrškom za rad bez internet konekcije i elektronsko potpisivanje otpremnica.
+          </p>
+        </article>
+
+        <article class="kartica">
+          <span class="bedz">Arhitektura</span>
+          <figure>
+            <img src="slike/galerija-arhitektura-baze.svg" alt="Šematski dijagram toka podataka kroz API gateway, servis nalaza i šifriranu bazu podataka">
+            <figcaption>Sigurnosna arhitektura MedikaPortal</figcaption>
+          </figure>
+          <h3>MedikaPortal — Šifriranje i tok podataka</h3>
+          <p>
+            Prikaz izolacije osjetljivih medicinskih zapisa kroz TLS sloj, kontrolu pristupa po ulogama i AES-256 šifriranje u bazi podataka.
+          </p>
+        </article>
+
+        <article class="kartica">
+          <span class="bedz">Analitika</span>
+          <figure>
+            <img src="slike/galerija-analitika-izvjestaj.svg" alt="Linijski grafikon kvartalnog poređenja potrošnje energije između osnovne i optimizovane krivulje">
+            <figcaption>Kvartalni izvještaj u sistemu EkoMreža</figcaption>
+          </figure>
+          <h3>EkoMreža — Kvartalni izvještaji</h3>
+          <p>
+            Modul za dugoročno poređenje potrošnje po pogonima koji rukovodstvu pruža jasnu osnovu za planiranje energetskih ušteda.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="okvir okvir-podnozja">
+      <div class="podnozje-info">
+        <p>&copy; 2036 Adin Dautović. Sva prava zadržana.</p>
+        <p>Izvor slika: vlastita fotografija autora i autorski vektorski SVG mockupi u folderu slike/.</p>
+      </div>
+      <ul class="podnozje-linkovi">
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="galerija.html">Galerija</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="#vrh" class="nazad-na-vrh">Nazad na vrh</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
